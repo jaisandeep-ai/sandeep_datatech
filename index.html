@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DataTeach.ai Courses</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: #f5f7fb;
+    }
+
+    header {
+        background: linear-gradient(135deg, #0f172a, #2563eb);
+        color: white;
+        padding: 20px 60px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+        font-weight: bold;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 80px 20px;
+        background: linear-gradient(to right, #1e3a8a, #3b82f6);
+        color: white;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+    }
+
+    .hero p {
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+
+    .btn {
+        background: white;
+        color: #2563eb;
+        padding: 12px 25px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .courses {
+        padding: 60px;
+    }
+
+    .courses h2 {
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 36px;
+        color: #1e293b;
+    }
+
+    .course-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+    }
+
+    .card {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+    }
+
+    .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .card-content {
+        padding: 20px;
+    }
+
+    .card h3 {
+        color: #1e293b;
+        margin-bottom: 10px;
+    }
+
+    .card p {
+        color: #475569;
+        line-height: 1.6;
+    }
+
+    .about {
+        background: white;
+        padding: 60px;
+        text-align: center;
+    }
+
+    .about h2 {
+        margin-bottom: 20px;
+        color: #1e293b;
+    }
+
+    .about p {
+        max-width: 800px;
+        margin: auto;
+        line-height: 1.8;
+        color: #475569;
+    }
+
+    footer {
+        background: #0f172a;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h2>DataTeach.ai</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Learn AI. Build Your Future.</h1>
+    <p>Industry-focused training in Data Science, AI, Analytics & Full Stack Development</p>
+    <a href="#" class="btn">Explore Courses</a>
+</section>
+
+<section class="courses">
+    <h2>Our Popular Courses</h2>
+
+    <div class="course-grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800" alt="Data Science">
+            <div class="card-content">
+                <h3>Data Science with Gen AI</h3>
+                <p>Learn machine learning, Python, statistics, data visualization, and generative AI tools.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" alt="Analytics">
+            <div class="card-content">
+                <h3>Data Analytics with Gen AI</h3>
+                <p>Master Excel, SQL, Power BI, Tableau, and AI-powered analytics techniques.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Java">
+            <div class="card-content">
+                <h3>Java Full Stack</h3>
+                <p>Frontend + backend development with Java, Spring Boot, databases, and deployment.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=800" alt="Python">
+            <div class="card-content">
+                <h3>Python Full Stack</h3>
+                <p>Build real-world applications using Python, Django, APIs, and modern frontend tools.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800" alt="AI">
+            <div class="card-content">
+                <h3>Generative AI</h3>
+                <p>Work with ChatGPT, LLMs, prompt engineering, AI automation, and intelligent applications.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800" alt="Agentic AI">
+            <div class="card-content">
+                <h3>Agentic AI</h3>
+                <p>Learn autonomous AI agents, workflows, tool use, and real-world automation systems.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="about">
+    <h2>Why Choose DataTeach.ai?</h2>
+    <p>
+        Affordable, practical, industry-ready AI education designed for students and professionals.
+        Learn from experts, build real projects, and accelerate your tech career.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 DataTeach.ai Learning Platform</p>
+</footer>
+
+</body>
+</html>
